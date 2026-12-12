@@ -1,0 +1,12 @@
+-Xdoclint:none '-quiet'
+-classpath 'C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-desktop\\build\\classes\\java\\main;C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-desktop\\build\\resources\\main;C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-core\\build\\classes\\java\\main;C:\\Users\\USER\\.gradle\\caches\\modules-2\\files-2.1\\org.json\\json\\20240303\\ebb88e8fb5122b7506d5cf1d69f1ccdb790d22a\\json-20240303.jar;C:\\Users\\USER\\.gradle\\caches\\modules-2\\files-2.1\\dev.onvoid.webrtc\\webrtc-java\\0.8.0\\a7393661463b5f7caaa3af9d3c2ea30c99030175\\webrtc-java-0.8.0.jar;C:\\Users\\USER\\.gradle\\caches\\modules-2\\files-2.1\\io.socket\\socket.io-client\\2.1.0\\d49d37d8c62bddec4d7d0a65add9859fab666d0e\\socket.io-client-2.1.0.jar;C:\\Users\\USER\\.gradle\\caches\\modules-2\\files-2.1\\io.socket\\engine.io-client\\2.1.0\\fb421e5575e69e1181e5fed3eea351929017f08e\\engine.io-client-2.1.0.jar;C:\\Users\\USER\\.gradle\\caches\\modules-2\\files-2.1\\com.squareup.okhttp3\\okhttp\\3.12.12\\d3e1ce1d2b3119adf270b2d00d947beb03fe3321\\okhttp-3.12.12.jar;C:\\Users\\USER\\.gradle\\caches\\modules-2\\files-2.1\\com.squareup.okio\\okio\\1.15.0\\bc28b5a964c8f5721eb58ee3f3c47a9bcbf4f4d8\\okio-1.15.0.jar'
+-d 'C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-desktop\\build\\docs\\javadoc'
+-doctitle 'slide-desktop 1.0.0-rc1 API'
+-html5 
+-notimestamp 
+-quiet 
+-windowtitle 'slide-desktop 1.0.0-rc1 API'
+'C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-desktop\\src\\main\\java\\ng\\com\\slide\\desktop\\DesktopMediaEngine.java'
+'C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-desktop\\src\\main\\java\\ng\\com\\slide\\desktop\\JavaSoundPcmSource.java'
+'C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-desktop\\src\\main\\java\\ng\\com\\slide\\desktop\\SlideSwing.java'
+'C:\\Users\\USER\\Downloads\\slide-sdk\\slide-sdk\\slide-desktop\\src\\main\\java\\ng\\com\\slide\\desktop\\VideoPanel.java'

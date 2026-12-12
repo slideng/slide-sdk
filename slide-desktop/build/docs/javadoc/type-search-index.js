@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ng.com.slide.desktop","l":"DesktopMediaEngine"},{"p":"ng.com.slide.desktop","l":"JavaSoundPcmSource"},{"p":"ng.com.slide.desktop","l":"SlideSwing"},{"p":"ng.com.slide.desktop","l":"VideoPanel"}];updateSearchResults();

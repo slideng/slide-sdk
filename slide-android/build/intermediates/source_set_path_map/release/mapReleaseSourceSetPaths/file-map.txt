@@ -1,0 +1,7 @@
+ng.com.slide.android.slide-android-pngs-0 C:\Users\USER\Downloads\slide-sdk\slide-sdk\slide-android\build\generated\res\pngs\release
+ng.com.slide.android.slide-android-resValues-1 C:\Users\USER\Downloads\slide-sdk\slide-sdk\slide-android\build\generated\res\resValues\release
+ng.com.slide.android.slide-android-mergeReleaseResources-2 C:\Users\USER\Downloads\slide-sdk\slide-sdk\slide-android\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+ng.com.slide.android.slide-android-mergeReleaseResources-3 C:\Users\USER\Downloads\slide-sdk\slide-sdk\slide-android\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+ng.com.slide.android.slide-android-release-4 C:\Users\USER\Downloads\slide-sdk\slide-sdk\slide-android\build\intermediates\merged_res\release\mergeReleaseResources
+ng.com.slide.android.slide-android-main-5 C:\Users\USER\Downloads\slide-sdk\slide-sdk\slide-android\src\main\res
+ng.com.slide.android.slide-android-release-6 C:\Users\USER\Downloads\slide-sdk\slide-sdk\slide-android\src\release\res

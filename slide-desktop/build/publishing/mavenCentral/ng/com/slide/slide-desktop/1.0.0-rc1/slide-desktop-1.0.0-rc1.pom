@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>ng.com.slide</groupId>
+  <artifactId>slide-desktop</artifactId>
+  <version>1.0.0-rc1</version>
+  <name>Slide Desktop (Swing/JVM)</name>
+  <description>Slide client for Java Swing / desktop JVM apps (Windows, macOS, Linux) built on webrtc-java.</description>
+  <url>https://slide.com.ng</url>
+  <licenses>
+    <license>
+      <name>The Apache License, Version 2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>slide</id>
+      <name>Slide</name>
+      <url>https://slide.com.ng</url>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/slideng/slide-sdk.git</connection>
+    <url>https://github.com/slideng/slide-sdk</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>ng.com.slide</groupId>
+      <artifactId>slide-core</artifactId>
+      <version>1.0.0-rc1</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.json</groupId>
+      <artifactId>json</artifactId>
+      <version>20240303</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>dev.onvoid.webrtc</groupId>
+      <artifactId>webrtc-java</artifactId>
+      <version>0.8.0</version>
+      <scope>compile</scope>
+    </dependency>
+  </dependencies>
+</project>

@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ng.com.slide",
+    "module": "slide-desktop",
+    "version": "1.0.0-rc1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ng.com.slide",
+          "module": "slide-core",
+          "version": {
+            "requires": "1.0.0-rc1"
+          }
+        },
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20240303"
+          }
+        },
+        {
+          "group": "dev.onvoid.webrtc",
+          "module": "webrtc-java",
+          "version": {
+            "requires": "0.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slide-desktop-1.0.0-rc1.jar",
+          "url": "slide-desktop-1.0.0-rc1.jar",
+          "size": 21952,
+          "sha512": "716c66e5a9cf80d86bb48628e31d34ac026d04eed81ecdfc128f38752181282648aef087bab6a093ffe6bbadfaa2c0f4ccd62aa69d856a453bca1cd4f181d863",
+          "sha256": "9920c5685d7b752366406ff156f0c3ca33d6bc45014ef88b81365aeb7043fd6c",
+          "sha1": "e39e8c8a79f05462ba46c461e82118e77d70fc84",
+          "md5": "4852a3f21b7170ca4682dab33cf016dd"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "ng.com.slide",
+          "module": "slide-core",
+          "version": {
+            "requires": "1.0.0-rc1"
+          }
+        },
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20240303"
+          }
+        },
+        {
+          "group": "dev.onvoid.webrtc",
+          "module": "webrtc-java",
+          "version": {
+            "requires": "0.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "slide-desktop-1.0.0-rc1.jar",
+          "url": "slide-desktop-1.0.0-rc1.jar",
+          "size": 21952,
+          "sha512": "716c66e5a9cf80d86bb48628e31d34ac026d04eed81ecdfc128f38752181282648aef087bab6a093ffe6bbadfaa2c0f4ccd62aa69d856a453bca1cd4f181d863",
+          "sha256": "9920c5685d7b752366406ff156f0c3ca33d6bc45014ef88b81365aeb7043fd6c",
+          "sha1": "e39e8c8a79f05462ba46c461e82118e77d70fc84",
+          "md5": "4852a3f21b7170ca4682dab33cf016dd"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "slide-desktop-1.0.0-rc1-sources.jar",
+          "url": "slide-desktop-1.0.0-rc1-sources.jar",
+          "size": 7567,
+          "sha512": "7c0ddc9a70173c77df660962ee769162f860240f0d5d1542c44e0bab2758f1d5a38eb72adff422ea58c47b174d4a08a4a4f862ea93b58ca347fab4089476155a",
+          "sha256": "52b31c9b61778c5f72bd606bf2cb1156b3b8a5f09eea60224c67e7e5cb239538",
+          "sha1": "f362fd3ebad9ffc51ab81c71531ad181acfb9ec0",
+          "md5": "7fdcdee678bfbb120c5f8d45ed156e21"
+        }
+      ]
+    }
+  ]
+}

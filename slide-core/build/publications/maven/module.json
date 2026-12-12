@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ng.com.slide",
+    "module": "slide-core",
+    "version": "1.0.0-rc1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.socket",
+          "module": "socket.io-client",
+          "version": {
+            "requires": "2.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.json",
+              "module": "json"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "slide-core-1.0.0-rc1.jar",
+          "url": "slide-core-1.0.0-rc1.jar",
+          "size": 35191,
+          "sha512": "c7f3369700187c695366e4116b9421bd078a05b2698153eed1a4c9bf7805262f2ea3901a1ee70ab0eb07b508e7c068ab631b9615135ce70fb1ab020ab8b9646c",
+          "sha256": "d5f653908b4245d35cdebc1e086ce9373fbe3fc56c91d46c58b987be9596af27",
+          "sha1": "19bb17bb98b1623137c7566c7117e514eed30e89",
+          "md5": "74b3afe7df012ad93bf3c23d0053e9c2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.socket",
+          "module": "socket.io-client",
+          "version": {
+            "requires": "2.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.json",
+              "module": "json"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "slide-core-1.0.0-rc1.jar",
+          "url": "slide-core-1.0.0-rc1.jar",
+          "size": 35191,
+          "sha512": "c7f3369700187c695366e4116b9421bd078a05b2698153eed1a4c9bf7805262f2ea3901a1ee70ab0eb07b508e7c068ab631b9615135ce70fb1ab020ab8b9646c",
+          "sha256": "d5f653908b4245d35cdebc1e086ce9373fbe3fc56c91d46c58b987be9596af27",
+          "sha1": "19bb17bb98b1623137c7566c7117e514eed30e89",
+          "md5": "74b3afe7df012ad93bf3c23d0053e9c2"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "slide-core-1.0.0-rc1-sources.jar",
+          "url": "slide-core-1.0.0-rc1-sources.jar",
+          "size": 18519,
+          "sha512": "2e0c51f48a3189ab39ead28a8637cd1d8f2e6ffa131197b4c25301950e022e2d3e4a4700290a19f3267381cf3c9afbd4f5cb8643b6612a173ecc0f69d2b3e32d",
+          "sha256": "512159685c91826fa8f41a99760b571c8af37109a7c8db4d29fcb051f7ce54df",
+          "sha1": "103f311ea75ade10cbc31b235a3c1236432634c3",
+          "md5": "49885870fb00950656e87b4fe0a6a4d6"
+        }
+      ]
+    }
+  ]
+}
